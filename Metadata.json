@@ -1,0 +1,7 @@
+{
+  "name": "Birku Pro Shop System",
+  "description": "A professional point-of-sale system for modern retailers with inventory tracking, debt management, and cloud sync.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

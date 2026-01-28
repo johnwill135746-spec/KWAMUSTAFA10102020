@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+  /* Container for the whole page to match the dark theme */
+  body {
+    background-color: #1a1a1a; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  /* The main math wrapper */
+  .math-container {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    /* Using Serif font to match the image exactly */
+    font-family: "Times New Roman", serif;
+    font-size: 52px;
+    letter-spacing: 1px;
+  }
+
+  /* The horizontal division bar */
+  .bar {
+    width: 100%;
+    height: 4px; /* Matches the thick white line in the image */
+    background-color: white;
+    margin: 8px 0;
+  }
+
+  .top, .bottom {
+    padding: 0 10px;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+
+  <div class="math-container">
+    <div class="top">−12 ÷ (−3) × 4 − (−20)</div>
+    <div class="bar"></div>
+    <div class="bottom">−6 × 6 ÷ 3 + (−6)</div>
+  </div>
+
+</body>
+</html>
